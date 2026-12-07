@@ -1,0 +1,7 @@
+{
+  "package": "simrail-railway-simulator-trainer",
+  "target": "SimRail - The Railway Simulator",
+  "version": "v1.9.3",
+  "arch": "x86_64",
+  "salt": "6e8c84"
+}
