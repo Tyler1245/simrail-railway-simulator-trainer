@@ -1,6 +1,6 @@
 ![SimRail - The Railway Simulator](./assets/hero.svg)
 
-### [**📘 SimRail - The Railway Simulator (v1.9.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 SimRail - The Railway Simulator (v1.9.3) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/simrail-railway-simulator-trainer`)**](https://inventory.helynhillinteriors.com/r/simrail-railway-simulator-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -92,3 +92,8 @@ simrail-railway-simulator-win64/
 ## Reference Tags & Search Index
 
 `simrail railway simulator` · `simrail railway simulator trainer` · `simrail railway simulator v1.9.3` · `simrail railway simulator windows 11` · `simrail railway simulator x64` · `simrail railway simulator download` · `simrail railway simulator github` · `simrail railway simulator 2026` · `simrail railway simulator portable` · `simrail railway simulator setup` · `simrail railway simulator config` · `simrail railway simulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`simrail - the railway simulator cheat` · `simrail - the railway simulator cheats` · `simrail - the railway simulator trainer` · `simrail - the railway simulator hack` · `simrail - the railway simulator esp` · `simrail - the railway simulator aimbot` · `simrail - the railway simulator wallhack` · `simrail - the railway simulator mod menu` · `simrail - the railway simulator mod` · `simrail - the railway simulator script` · `simrail - the railway simulator free download` · `simrail - the railway simulator 2026`
